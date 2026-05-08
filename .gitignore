@@ -1,0 +1,42 @@
+# 编译输出
+*.o
+*.o.d
+*.crf
+*.d
+*.dep
+*.hex
+*.axf
+*.sct
+*.lnp
+*.iex
+*.map
+*.lst
+*.bak
+*.scvd
+*.dbgconf
+
+# 工具链和安装包
+*.exe
+*.zip
+*.rar
+*.7z
+*.iso
+*.dll
+*.so
+*.lib
+
+# 大文件
+*.pptx
+
+# IDE 备份
+*.uvoptx.bak
+*.uvprojx.bak
+*.sdk
+
+# 系统文件
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# 其他二进制
+*.bin
